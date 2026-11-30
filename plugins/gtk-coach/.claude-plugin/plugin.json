@@ -1,0 +1,10 @@
+{
+  "name": "gtk-coach",
+  "displayName": "GTK Coach",
+  "version": "0.1.0",
+  "description": "Your GTK coach for small DoD subcontractors. Works the GTK pathway with you one step at a time: your Teaming Map, getting findable, your message kit and outreach to the primes most likely to hire you. Needs a GTK account.",
+  "author": { "name": "Get Them Known Marketing (GTK)", "url": "https://gtkmark.com" },
+  "homepage": "https://github.com/AthleticEdge/gtk-plugin",
+  "license": "MIT",
+  "keywords": ["gtk", "dod", "subcontracting", "teaming", "business development"]
+}

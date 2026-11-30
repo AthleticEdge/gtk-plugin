@@ -1,0 +1,17 @@
+{
+  "name": "gtk",
+  "owner": {
+    "name": "Get Them Known Marketing (GTK)",
+    "url": "https://gtkmark.com"
+  },
+  "metadata": {
+    "description": "GTK plugins for small DoD subcontractors."
+  },
+  "plugins": [
+    {
+      "name": "gtk-coach",
+      "source": "./plugins/gtk-coach",
+      "description": "Your GTK coach: works the GTK pathway with you one step at a time, from your Teaming Map to outreach to the primes most likely to hire you."
+    }
+  ]
+}
